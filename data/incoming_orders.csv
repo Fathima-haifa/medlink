@@ -1,0 +1,6 @@
+order_id,facility_id,medicine_id,quantity,ordered_date,expected_arrival_date,status
+PO-901,FAC-A,MED-X,30,2026-12-02,2026-12-14,Delayed
+PO-902,FAC-C,MED-X,25,2026-12-03,2026-12-10,In Transit
+PO-903,FAC-B,MED-06,40,2026-12-04,2026-12-09,In Transit
+PO-904,FAC-E,MED-07,80,2026-12-04,2026-12-07,In Transit
+PO-905,FAC-H,MED-10,20,2026-12-05,2026-12-11,Scheduled

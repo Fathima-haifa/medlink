@@ -1,0 +1,9 @@
+facility_id,code,name,short_name,facility_type,zone,latitude,longitude,cold_chain_capable,authorised_officer
+FAC-A,A,Asha Nagar PHC (Facility A),Asha Nagar PHC,PHC,West Zone,12.978,77.572,True,Dr. Kavita Rao
+FAC-B,B,Bharati General Hospital (Facility B),Bharati Hospital,Hospital,Central North,12.991,77.604,True,Dr. Arjun Menon
+FAC-C,C,Chandra Care Clinic (Facility C),Chandra Clinic,Clinic,South East,12.948,77.618,True,Dr. Meera Iyer
+FAC-D,D,Deccan Medical Centre,Deccan Medical,Hospital,North West,13.012,77.556,True,Dr. Suresh Kulkarni
+FAC-E,E,Ekta Community Clinic,Ekta Clinic,Clinic,South West,12.931,77.542,False,Nurse Priya Nair
+FAC-F,F,Fathima Rural PHC,Fathima PHC,PHC,Outer North,13.035,77.648,True,Dr. Imtiaz Khan
+FAC-G,G,Gokhale Memorial Hospital,Gokhale Hospital,Hospital,East Zone,12.961,77.652,True,Dr. Ananya Deshmukh
+FAC-H,H,Harbour Point Clinic,Harbour Clinic,Clinic,Outer South,12.912,77.634,True,Dr. Vikram Shetty
